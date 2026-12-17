@@ -177,8 +177,14 @@
     {
       "label": "LinkedIn",
       "sub": "makarios-faiz",
-      "url": "https://www.linkedin.com/in/makarios-faiz-157750278/",
+      "url": "https://linkedin.com/in/makarios-faiz",
       "icon": "linkedin"
+    },
+    {
+      "label": "Instagram",
+      "sub": "@makarios.faiz_",
+      "url": "https://instagram.com/makarios.faiz_",
+      "icon": "siInstagram"
     },
     {
       "label": "Email",

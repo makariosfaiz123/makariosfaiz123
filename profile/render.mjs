@@ -122,7 +122,7 @@ const lines = [
   pic('snake-heading', 'Contribution snake'),
   `<picture><source media="(prefers-color-scheme: dark)" srcset="${snakeBase}/github-contribution-grid-snake.svg"><img src="${snakeBase}/github-contribution-grid-snake-light.svg" alt="Contribution snake" width="100%"></picture>`,
   '',
-  cfg.links.map((l, i) => linked(l.url, pic(`link-${i + 1}`, `${l.label}: ${l.sub}`, '19%'))).join('\n'),
+  [0, 3].map((s) => cfg.links.slice(s, s + 3).map((l, i) => linked(l.url, pic(`link-${s + i + 1}`, `${l.label}: ${l.sub}`, '32%'))).join('\n')).join('\n'),
   pic('footer', 'git push origin main: Everything up-to-date'),
   '',
   '</div>',

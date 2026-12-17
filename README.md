@@ -19,11 +19,12 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/snake-heading-dark.svg"><img src="profile/cards/snake-heading-light.svg" alt="Contribution snake" width="100%"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/makariosfaiz123/makariosfaiz123/output/github-contribution-grid-snake.svg"><img src="https://raw.githubusercontent.com/makariosfaiz123/makariosfaiz123/output/github-contribution-grid-snake-light.svg" alt="Contribution snake" width="100%"></picture>
 
-<a href="https://github.com/makariosfaiz123"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-1-dark.svg"><img src="profile/cards/link-1-light.svg" alt="GitHub: makariosfaiz123" width="19%"></picture></a>
-<a href="https://www.linkedin.com/in/makarios-faiz-157750278/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-2-dark.svg"><img src="profile/cards/link-2-light.svg" alt="LinkedIn: makarios-faiz" width="19%"></picture></a>
-<a href="mailto:makariosfaiz2121@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-3-dark.svg"><img src="profile/cards/link-3-light.svg" alt="Email: say hello" width="19%"></picture></a>
-<a href="https://wa.me/201208584569"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-4-dark.svg"><img src="profile/cards/link-4-light.svg" alt="WhatsApp: chat with me" width="19%"></picture></a>
-<a href="https://t.me/Makariosfaiz"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-5-dark.svg"><img src="profile/cards/link-5-light.svg" alt="Telegram: @Makariosfaiz" width="19%"></picture></a>
+<a href="https://github.com/makariosfaiz123"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-1-dark.svg"><img src="profile/cards/link-1-light.svg" alt="GitHub: makariosfaiz123" width="32%"></picture></a>
+<a href="https://linkedin.com/in/makarios-faiz"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-2-dark.svg"><img src="profile/cards/link-2-light.svg" alt="LinkedIn: makarios-faiz" width="32%"></picture></a>
+<a href="https://instagram.com/makarios.faiz_"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-3-dark.svg"><img src="profile/cards/link-3-light.svg" alt="Instagram: @makarios.faiz_" width="32%"></picture></a>
+<a href="mailto:makariosfaiz2121@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-4-dark.svg"><img src="profile/cards/link-4-light.svg" alt="Email: say hello" width="32%"></picture></a>
+<a href="https://wa.me/201208584569"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-5-dark.svg"><img src="profile/cards/link-5-light.svg" alt="WhatsApp: chat with me" width="32%"></picture></a>
+<a href="https://t.me/Makariosfaiz"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-6-dark.svg"><img src="profile/cards/link-6-light.svg" alt="Telegram: @Makariosfaiz" width="32%"></picture></a>
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg"><img src="profile/cards/footer-light.svg" alt="git push origin main: Everything up-to-date" width="100%"></picture>
 
 </div>
