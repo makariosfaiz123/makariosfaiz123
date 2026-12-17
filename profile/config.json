@@ -1,0 +1,202 @@
+{
+  "username": "makariosfaiz123",
+  "name": "MAKARIOS",
+  "role": "Full Stack Developer (.NET | React)",
+  "location": "Al Maadi, Egypt",
+  "tagline": "Computer Science @ Sohag University",
+  "avatar": "profile/avatar.jpg",
+  "avatarCrop": {
+    "left": 40,
+    "top": 0,
+    "width": 380,
+    "height": 380
+  },
+  "about": [
+    {
+      "msg": "building 3D web experiences with Three.js + GSAP",
+      "date": "today"
+    },
+    {
+      "msg": "sharpening Clean Architecture in ASP.NET Core",
+      "date": "this week"
+    },
+    {
+      "msg": "shipped Hoodis3D, a 3D hoodie store",
+      "date": "Oct 2026"
+    },
+    {
+      "msg": "published my first repos, CS @ Sohag University",
+      "date": "2025"
+    }
+  ],
+  "stack": [
+    {
+      "name": "C#",
+      "icon": "csharp"
+    },
+    {
+      "name": ".NET",
+      "icon": "siDotnet"
+    },
+    {
+      "name": "EF Core",
+      "icon": "efcore"
+    },
+    {
+      "name": "SQL Server",
+      "icon": "sqlserver"
+    },
+    {
+      "name": "MySQL",
+      "icon": "siMysql"
+    },
+    {
+      "name": "JWT",
+      "icon": "siJsonwebtokens"
+    },
+    {
+      "name": "Swagger",
+      "icon": "siSwagger"
+    },
+    {
+      "name": "React",
+      "icon": "siReact"
+    },
+    {
+      "name": "Next.js",
+      "icon": "siNextdotjs"
+    },
+    {
+      "name": "TypeScript",
+      "icon": "siTypescript"
+    },
+    {
+      "name": "JavaScript",
+      "icon": "siJavascript"
+    },
+    {
+      "name": "HTML5",
+      "icon": "siHtml5"
+    },
+    {
+      "name": "CSS3",
+      "icon": "siCss"
+    },
+    {
+      "name": "Tailwind",
+      "icon": "siTailwindcss"
+    },
+    {
+      "name": "Redux",
+      "icon": "siRedux"
+    },
+    {
+      "name": "Three.js",
+      "icon": "siThreedotjs"
+    },
+    {
+      "name": "GSAP",
+      "icon": "siGreensock"
+    },
+    {
+      "name": "Git",
+      "icon": "siGit"
+    },
+    {
+      "name": "Docker",
+      "icon": "siDocker"
+    },
+    {
+      "name": "Postman",
+      "icon": "siPostman"
+    },
+    {
+      "name": "VS Code",
+      "icon": "vscode"
+    },
+    {
+      "name": "Visual Studio",
+      "icon": "visualstudio"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Hoodis3D",
+      "url": "https://github.com/makariosfaiz123/Hoodis3D",
+      "demo": "https://hoodis3-d.vercel.app/",
+      "desc": "Interactive hoodie store with a 3D viewer, live color customization and scroll animations.",
+      "lang": "JavaScript",
+      "tags": [
+        "React",
+        "Three.js",
+        "GSAP"
+      ]
+    },
+    {
+      "name": "gsap_macbook",
+      "url": "https://github.com/makariosfaiz123/gsap_macbook",
+      "demo": "https://gsap-macbook-lovat.vercel.app",
+      "desc": "Cinematic MacBook Pro 3D landing page with scroll-driven camera and dynamic lighting.",
+      "lang": "JavaScript",
+      "tags": [
+        "React",
+        "R3F",
+        "GSAP"
+      ]
+    },
+    {
+      "name": "LEX",
+      "url": "https://github.com/makariosfaiz123/LEX",
+      "desc": "Clean Architecture .NET solution: Domain, Persistence, Service, Shared and Web layers.",
+      "lang": "C#",
+      "tags": [
+        "ASP.NET Core",
+        "Clean Arch"
+      ]
+    },
+    {
+      "name": "E-commarce",
+      "url": "https://github.com/makariosfaiz123/E-commarce",
+      "demo": "https://e-commarce-seven.vercel.app/",
+      "desc": "Responsive e-commerce storefront built with React, Vite and Tailwind CSS.",
+      "lang": "JavaScript",
+      "tags": [
+        "React",
+        "Vite",
+        "Tailwind"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "sub": "makariosfaiz123",
+      "url": "https://github.com/makariosfaiz123",
+      "icon": "siGithub"
+    },
+    {
+      "label": "LinkedIn",
+      "sub": "makarios-faiz",
+      "url": "https://www.linkedin.com/in/makarios-faiz-157750278/",
+      "icon": "linkedin"
+    },
+    {
+      "label": "Email",
+      "sub": "say hello",
+      "url": "mailto:makariosfaiz2121@gmail.com",
+      "icon": "mail"
+    },
+    {
+      "label": "WhatsApp",
+      "sub": "chat with me",
+      "url": "https://wa.me/201208584569",
+      "icon": "siWhatsapp"
+    },
+    {
+      "label": "Telegram",
+      "sub": "@Makariosfaiz",
+      "url": "https://t.me/Makariosfaiz",
+      "icon": "siTelegram"
+    }
+  ]
+}

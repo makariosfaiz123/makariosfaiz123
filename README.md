@@ -1,124 +1,29 @@
-<h1 align="center">👋 Hey there, I'm Makarios Faiz Fawzy</h1>
-<h3 align="center">🚀 Full Stack Developer (.NET | React)</h3>
-
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?lines=Full+Stack+Developer;ASP.NET+Core+%7C+React+Developer;Clean+Architecture+Enthusiast;Always+Learning+New+Tech&font=Fira%20Code&center=true&width=750&height=60&duration=3000&pause=1000&color=00C6FF&vCenter=true&size=24" alt="Typing animation: Full Stack Developer, ASP.NET Core and React Developer" />
-</p>
-
-## 💫 About Me
-
-- 🧑‍💻 Full Stack developer working with **ASP.NET Core** and **React**
-- 🎓 Computer Science student at **Sohag University**
-- ⚙️ I build REST APIs, authentication systems and responsive web apps
-- 🏗️ I care about Clean Architecture, performance and polished frontend experiences
-- 🎬 Currently exploring **3D on the web** (Three.js, React Three Fiber, GSAP)
-
----
-
-## 🛠️ Featured Projects
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🧥 Hoodis3D</h3>
-      <p>Interactive hoodie e-commerce experience with a 3D viewer, real-time color customization and scroll-triggered animations.</p>
-      <p><b>React · Three.js · React Three Fiber · GSAP · Tailwind CSS</b></p>
-      <p><a href="https://hoodis3-d.vercel.app/">🔗 Live Demo</a> · <a href="https://github.com/makariosfaiz123/Hoodis3D">💻 Code</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>💻 MacBook Pro 3D Showcase</h3>
-      <p>Cinematic 3D landing page with scroll-driven camera movement, dynamic lighting and floating UI inside the 3D scene.</p>
-      <p><b>React · Three.js · React Three Fiber · GSAP</b></p>
-      <p><a href="https://gsap-macbook-lovat.vercel.app">🔗 Live Demo</a> · <a href="https://github.com/makariosfaiz123/gsap_macbook">💻 Code</a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🏛️ LEX</h3>
-      <p>.NET solution split into Domain, Persistence, Service, Service Abstraction, Shared and Web layers, following Clean Architecture principles.</p>
-      <p><b>C# · ASP.NET Core</b></p>
-      <p><a href="https://github.com/makariosfaiz123/LEX">💻 Code</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🛒 E-Commerce</h3>
-      <p>Responsive e-commerce storefront built with React and Tailwind CSS.</p>
-      <p><b>React · Vite · Tailwind CSS</b></p>
-      <p><a href="https://e-commarce-seven.vercel.app/">🔗 Live Demo</a> · <a href="https://github.com/makariosfaiz123/E-commarce">💻 Code</a></p>
-    </td>
-  </tr>
-</table>
-
-<p align="center"><a href="https://github.com/makariosfaiz123?tab=repositories">📂 See all repositories →</a></p>
-
----
-
-## 🧠 Languages & Tools
-
-<p align="center">
-  <!-- Backend -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" width="45" alt="C#" title="C#"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dotnetcore/dotnetcore-original.svg" width="45" alt="ASP.NET Core" title="ASP.NET Core / .NET"/>
-  <img src="https://avatars.githubusercontent.com/u/9141961?s=200&v=4" width="45" alt="Entity Framework Core" title="Entity Framework Core"/>
-  <img src="https://jwt.io/img/pic_logo.svg" width="45" alt="JWT" title="JWT Authentication"/>
-  <!-- Frontend -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="45" alt="HTML5" title="HTML5"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="45" alt="CSS3" title="CSS3"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="45" alt="JavaScript" title="JavaScript"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="45" alt="TypeScript" title="TypeScript"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="45" alt="React" title="React"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" width="45" alt="Next.js" title="Next.js"/>
-  <img src="https://redux.js.org/img/redux.svg" width="45" alt="Redux Toolkit" title="Redux Toolkit"/>
-  <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" width="45" alt="Tailwind CSS" title="Tailwind CSS"/>
-  <!-- Databases -->
-  <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" width="45" alt="SQL Server" title="SQL Server"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="45" alt="MySQL" title="MySQL"/>
-  <!-- Tools -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="45" alt="Git" title="Git"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="45" alt="Docker" title="Docker"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg" width="45" alt="Postman" title="Postman"/>
-  <img src="https://static1.smartbear.co/swagger/media/assets/images/swagger_logo.svg" width="45" alt="Swagger" title="Swagger"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="45" alt="VS Code" title="VS Code"/>
-  <img src="https://visualstudio.microsoft.com/wp-content/uploads/2022/11/vs-icon.svg" width="45" alt="Visual Studio" title="Visual Studio"/>
-</p>
-
----
-
-## 🌍 Connect With Me
-
+<!-- Generated by profile/render.mjs. Edit profile/config.json instead. -->
 <div align="center">
-<table>
-  <tr>
-    <td align="center" width="80">
-      <a href="https://www.linkedin.com/in/makarios-faiz-157750278/"><img src="https://github.com/gayanvoice/github-active-users-monitor/raw/master/public/images/icons/linkedin.svg" width="48" height="48" alt="LinkedIn"/></a>
-    </td>
-    <td align="center" width="80">
-      <a href="mailto:makariosfaiz2121@gmail.com"><img src="https://github.com/gayanvoice/github-active-users-monitor/raw/master/public/images/icons/gmail.svg" width="48" height="48" alt="Email"/></a>
-    </td>
-    <td align="center" width="80">
-      <a href="https://wa.me/201208584569"><img src="https://github.com/gayanvoice/github-active-users-monitor/raw/master/public/images/icons/whatsapp.svg" width="48" height="48" alt="WhatsApp"/></a>
-    </td>
-    <td align="center" width="80">
-      <a href="https://t.me/Makariosfaiz"><img src="https://github.com/gayanvoice/github-active-users-monitor/raw/master/public/images/icons/telegram.svg" width="48" height="48" alt="Telegram"/></a>
-    </td>
-  </tr>
-</table>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg"><img src="profile/cards/header-light.svg" alt="MAKARIOS: Full Stack Developer (.NET | React)" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img src="profile/cards/about-light.svg" alt="About me as a git log" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img src="profile/cards/stack-light.svg" alt="Tech stack" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" alt="GitHub stats" width="49%"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" alt="Language breakdown" width="49%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" alt="Contribution streak" width="100%"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-heading-dark.svg"><img src="profile/cards/projects-heading-light.svg" alt="Projects" width="100%"></picture>
+
+<a href="https://github.com/makariosfaiz123/Hoodis3D"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg"><img src="profile/cards/project-1-light.svg" alt="Hoodis3D: Interactive hoodie store with a 3D viewer, live color customization and scroll animations." width="49%"></picture></a>
+<a href="https://github.com/makariosfaiz123/gsap_macbook"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg"><img src="profile/cards/project-2-light.svg" alt="gsap_macbook: Cinematic MacBook Pro 3D landing page with scroll-driven camera and dynamic lighting." width="49%"></picture></a>
+<a href="https://github.com/makariosfaiz123/LEX"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg"><img src="profile/cards/project-3-light.svg" alt="LEX: Clean Architecture .NET solution: Domain, Persistence, Service, Shared and Web layers." width="49%"></picture></a>
+<a href="https://github.com/makariosfaiz123/E-commarce"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-dark.svg"><img src="profile/cards/project-4-light.svg" alt="E-commarce: Responsive e-commerce storefront built with React, Vite and Tailwind CSS." width="49%"></picture></a>
+
+<p align="center"><a href="https://hoodis3-d.vercel.app/">Hoodis3D live demo</a> &nbsp;·&nbsp; <a href="https://gsap-macbook-lovat.vercel.app">gsap_macbook live demo</a> &nbsp;·&nbsp; <a href="https://e-commarce-seven.vercel.app/">E-commarce live demo</a> &nbsp;·&nbsp; <a href="https://github.com/makariosfaiz123?tab=repositories">all repositories</a></p>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/snake-heading-dark.svg"><img src="profile/cards/snake-heading-light.svg" alt="Contribution snake" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/makariosfaiz123/makariosfaiz123/output/github-contribution-grid-snake.svg"><img src="https://raw.githubusercontent.com/makariosfaiz123/makariosfaiz123/output/github-contribution-grid-snake-light.svg" alt="Contribution snake" width="100%"></picture>
+
+<a href="https://github.com/makariosfaiz123"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-1-dark.svg"><img src="profile/cards/link-1-light.svg" alt="GitHub: makariosfaiz123" width="19%"></picture></a>
+<a href="https://www.linkedin.com/in/makarios-faiz-157750278/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-2-dark.svg"><img src="profile/cards/link-2-light.svg" alt="LinkedIn: makarios-faiz" width="19%"></picture></a>
+<a href="mailto:makariosfaiz2121@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-3-dark.svg"><img src="profile/cards/link-3-light.svg" alt="Email: say hello" width="19%"></picture></a>
+<a href="https://wa.me/201208584569"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-4-dark.svg"><img src="profile/cards/link-4-light.svg" alt="WhatsApp: chat with me" width="19%"></picture></a>
+<a href="https://t.me/Makariosfaiz"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-5-dark.svg"><img src="profile/cards/link-5-light.svg" alt="Telegram: @Makariosfaiz" width="19%"></picture></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg"><img src="profile/cards/footer-light.svg" alt="git push origin main: Everything up-to-date" width="100%"></picture>
+
 </div>
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=makariosfaiz123&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Makarios GitHub Stats" />
-  <img width="48%" src="https://streak-stats.demolab.com/?user=makariosfaiz123&theme=tokyonight&hide_border=true" alt="Makarios Streak Stats" />
-</p>
-
-<p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=makariosfaiz123&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" />
-</p>
-
-## 🐍 Contribution Snake
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/makariosfaiz123/makariosfaiz123/output/github-contribution-grid-snake.svg" alt="Contribution snake" />
-</p>

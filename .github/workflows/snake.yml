@@ -4,6 +4,12 @@ on:
   schedule:
     - cron: "0 */12 * * *"
   workflow_dispatch:
+  push:
+    paths:
+      - ".github/workflows/snake.yml"
+
+permissions:
+  contents: write
 
 jobs:
   build:
@@ -11,14 +17,15 @@ jobs:
 
     steps:
       - name: Checkout repo
-        uses: actions/checkout@v3
+        uses: actions/checkout@v4
 
       - name: Generate Snake
         uses: Platane/snk@v3
         with:
           github_user_name: makariosfaiz123
           outputs: |
-            dist/github-contribution-grid-snake.svg?palette=github-dark
+            dist/github-contribution-grid-snake.svg?color_snake=#FBF3EC&color_dots=#24100F,#5A0D12,#9A1218,#E1141A,#FF5A5E
+            dist/github-contribution-grid-snake-light.svg?color_snake=#1E0B0C&color_dots=#F1E2DD,#F7C6BF,#F08A80,#E1141A,#9A0B10
 
       - name: Push Snake
         uses: crazy-max/ghaction-github-pages@v3
