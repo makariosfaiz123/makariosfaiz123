@@ -34,7 +34,14 @@ function sampleData() {
       { name: 'C#', size: 38 }, { name: 'JavaScript', size: 31 }, { name: 'TypeScript', size: 14 },
       { name: 'CSS', size: 9 }, { name: 'HTML', size: 5 }, { name: 'Dart', size: 3 }
     ],
-    days
+    days,
+    timezone: cfg.timezone || 'UTC',
+    hours: Array.from({ length: 7 }, (_, dow) =>
+      Array.from({ length: 24 }, (_, h) => {
+        const evening = Math.exp(-Math.pow((h - 22) / 3.2, 2)) * 9 + Math.exp(-Math.pow((h - 15) / 3, 2)) * 4;
+        return Math.round(evening * (dow === 5 ? 0.5 : 1) * (0.6 + rand() * 0.8));
+      })
+    )
   };
 }
 
@@ -86,6 +93,7 @@ await emit('stack', (th) => C.stack(cfg, th));
 await emit('stats', (th) => C.stats(data, th, sample));
 await emit('languages', (th) => C.languages(data, th, sample));
 await emit('streak', (th) => C.streak(data, th, sample));
+await emit('heatmap', (th) => C.heatmap(data.hours ? data : { ...data, hours: sampleData().hours, timezone: sampleData().timezone }, th, sample || !data.hours));
 await emit('projects-heading', (th) => C.heading('projects-heading', 'projects', 'things I built, tap a card to open the repo', th));
 for (let i = 0; i < cfg.projects.length; i++) await emit(`project-${i + 1}`, (th) => C.project(cfg.projects[i], i, th));
 await emit('snake-heading', (th) => C.heading('snake-heading', 'contribution snake', 'it eats my contribution graph, twice a day', th));
@@ -111,6 +119,7 @@ const lines = [
   pic('stack', 'Tech stack'),
   pic('stats', 'GitHub stats', '49%') + pic('languages', 'Language breakdown', '49%'),
   pic('streak', 'Contribution streak'),
+  pic('heatmap', 'When I commit, by weekday and hour'),
   '',
   pic('projects-heading', 'Projects'),
   '',

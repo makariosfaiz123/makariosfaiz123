@@ -1,4 +1,5 @@
-// Reads public GitHub data for the profile cards and saves it to profile/data/github.json.
+// Reads GitHub data for the profile cards and saves it to profile/data/github.json.
+// It sees whatever the token sees: the Action's default token reads public data only, a PROFILE_TOKEN also reads private repos.
 // With no GITHUB_TOKEN it prints a message and exits without an error.
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import { dirname, join } from 'node:path';
@@ -35,7 +36,7 @@ const profile = await gql(
       issues{totalCount}
       repositories(ownerAffiliations:OWNER,isFork:false,first:100,orderBy:{field:PUSHED_AT,direction:DESC}){
         totalCount
-        nodes{ stargazerCount languages(first:10,orderBy:{field:SIZE,direction:DESC}){edges{size node{name}}} }
+        nodes{ nameWithOwner pushedAt stargazerCount languages(first:10,orderBy:{field:SIZE,direction:DESC}){edges{size node{name}}} }
       }
       contributionsCollection{
         contributionCalendar{ totalContributions weeks{contributionDays{date contributionCount}} }
@@ -72,8 +73,37 @@ const days = profile.contributionsCollection.contributionCalendar.weeks.flatMap(
   w.contributionDays.map((d) => ({ date: d.date, count: d.contributionCount }))
 );
 
+// when do I commit? Count my commits from the last 12 months by weekday x hour in my timezone.
+// Only the default branch of each repo is read, which is also how GitHub counts contributions.
+const tz = config.timezone || 'UTC';
+const fmt = new Intl.DateTimeFormat('en-US', { timeZone: tz, weekday: 'short', hour: 'numeric', hourCycle: 'h23' });
+const DOW = { Sun: 0, Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6 };
+const hours = Array.from({ length: 7 }, () => Array(24).fill(0));
+const since = new Date(Date.now() - 365 * 86400000).toISOString();
+let counted = 0;
+for (const r of profile.repositories.nodes) {
+  if (r.pushedAt < since) continue;
+  for (let page = 1; page <= 3; page++) {
+    const res = await fetch(
+      `https://api.github.com/repos/${r.nameWithOwner}/commits?author=${login}&since=${since}&per_page=100&page=${page}`,
+      { headers: { Authorization: `bearer ${token}`, 'User-Agent': 'profile-cards', Accept: 'application/vnd.github+json' } }
+    );
+    if (!res.ok) break; // empty repo (409), no access (404/403): skip it
+    const list = await res.json();
+    for (const c of list) {
+      const parts = Object.fromEntries(fmt.formatToParts(new Date(c.commit.author.date)).map((p) => [p.type, p.value]));
+      hours[DOW[parts.weekday]][Number(parts.hour)]++;
+      counted++;
+    }
+    if (list.length < 100) break;
+  }
+}
+
 const data = {
   login,
+  timezone: tz,
+  hours,
+  hoursCounted: counted,
   generatedAt: new Date().toISOString(),
   followers: profile.followers.totalCount,
   repos: profile.repositories.totalCount,
@@ -89,4 +119,4 @@ const data = {
 const out = process.env.DATA_PATH || join(here, 'data', 'github.json');
 await mkdir(dirname(out), { recursive: true });
 await writeFile(out, JSON.stringify(data));
-console.log(`Saved data for ${login}: ${commits} commits, ${data.prs} PRs, ${stars} stars, ${days.length} days.`);
+console.log(`Saved data for ${login}: ${commits} commits, ${data.prs} PRs, ${stars} stars, ${days.length} days, ${counted} commits timed.`);

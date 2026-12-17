@@ -244,6 +244,57 @@ export async function streak(d, th, sample) {
   return c.svg();
 }
 
+/* ----------------------------------------------------------------- heatmap */
+const DAY_ORDER = [6, 0, 1, 2, 3, 4, 5]; // Saturday first, like the Egyptian week
+const DAY_SHORT = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
+const DAY_LONG = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
+const hour12 = (h) => `${h % 12 === 0 ? 12 : h % 12} ${h < 12 ? 'AM' : 'PM'}`;
+
+export async function heatmap(d, th, sample) {
+  const c = new Card('heatmap', 1280, 372, th, { T: 14, Dmax: 3.2, label: sample ? 'Sample data' : null });
+  const grid = d.hours;
+  const total = grid.flat().reduce((a, b) => a + b, 0);
+  const byHour = Array.from({ length: 24 }, (_, h) => grid.reduce((a, row) => a + row[h], 0));
+  const byDay = grid.map((row) => row.reduce((a, b) => a + b, 0));
+  const peakHour = byHour.indexOf(Math.max(...byHour));
+  const peakDay = byDay.indexOf(Math.max(...byDay));
+  const night = byHour.reduce((a, n, h) => a + (h >= 22 || h < 5 ? n : 0), 0);
+  const pct = total ? Math.round((night / total) * 100) : 0;
+  c.alt = `When I commit: busiest hour ${hour12(peakHour)}, busiest day ${DAY_LONG[peakDay]}, ${pct}% of commits at night`;
+  const tzName = (d.timezone || 'UTC').split('/').pop().replace(/_/g, ' ');
+  c.text(40, 50, 'week', { size: 20, weight: 700 });
+  c.text(108, 50, `when I commit, ${tzName} time`, { size: 15, fill: th.muted });
+
+  const max = Math.max(1, ...grid.flat());
+  const level = (n) => (n <= 0 ? 0 : Math.min(4, Math.ceil((n / max) * 4)));
+  const cs = 28, pitch = 34, x0 = 88, y0 = 92;
+  for (let h = 0; h < 24; h += 3) c.text(x0 + h * pitch, y0 - 12, hour12(h).replace(' ', '').toLowerCase(), { size: 12, fill: th.muted });
+  let peak = null;
+  DAY_ORDER.forEach((dow, row) => {
+    c.text(40, y0 + row * pitch + 19, DAY_SHORT[dow], { size: 13, fill: th.muted });
+    for (let h = 0; h < 24; h++) {
+      const n = grid[dow][h];
+      c.rect(x0 + h * pitch, y0 + row * pitch, cs, cs, { rx: 5, fill: th.sq[level(n)], kind: 'pop', d: h * 0.04 + row * 0.08 });
+      if (n === max) peak = peak || [h, row];
+    }
+  });
+  if (peak) c.rect(x0 + peak[0] * pitch - 2, y0 + peak[1] * pitch - 2, cs + 4, cs + 4, { rx: 6, fill: th.sq[4], stroke: th.hi, sw: 1.4, kind: 'pop', d: 2.4 });
+
+  const px = 960;
+  const rows = [
+    [hour12(peakHour), 'busiest hour', `${fmt(byHour[peakHour])} commits`],
+    [DAY_LONG[peakDay], 'busiest day', `${fmt(byDay[peakDay])} commits`],
+    [`${pct}%`, 'of commits at night', '10 PM to 5 AM']
+  ];
+  rows.forEach(([big, label, sub], i) => {
+    const y = 104 + i * 86;
+    c.text(px, y, big, { size: 34, weight: 700, fill: i === 2 ? th.accent : th.text, kind: 'fade', d: 0.5 + i * 0.3 });
+    c.text(px, y + 24, label, { size: 15, kind: 'fade', d: 0.6 + i * 0.3 });
+    c.text(px, y + 44, sub, { size: 13, fill: th.muted, kind: 'fade', d: 0.7 + i * 0.3 });
+  });
+  return c.svg();
+}
+
 /* --------------------------------------------------------- heading + projects */
 export async function heading(id, title, sub, th) {
   const c = new Card(id, 1280, 110, th, { T: 12, Dmax: 1.6 });

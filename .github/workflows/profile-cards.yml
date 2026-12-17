@@ -38,7 +38,8 @@ jobs:
       - name: Fetch GitHub data
         run: node profile/fetch.mjs
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          # PROFILE_TOKEN (read-only, all repos) lets the cards count private work; falls back to the default token
+          GITHUB_TOKEN: ${{ secrets.PROFILE_TOKEN || secrets.GITHUB_TOKEN }}
 
       - name: Render cards
         run: node profile/render.mjs
